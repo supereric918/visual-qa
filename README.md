@@ -72,7 +72,7 @@ Without that visual loop, even when an agent claims a page is "clean and respons
 
 Requires **Python 3.10+**.
 
-### Option A — One-line trial (available once pushed; PyPI release planned)
+### Option A — One-line trial (direct from GitHub; PyPI release planned)
 
 ```bash
 # Run once without installing globally (requires uv)
