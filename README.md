@@ -70,6 +70,10 @@ Without that visual loop, even when an agent claims a page is "clean and respons
 
 ## 30-Second Quick Start
 
+> **No terminal? Let your AI coding agent install it for you.**  
+> Paste this into Claude Code, Cursor, Antigravity, or OpenCode:  
+> `Read https://github.com/supereric918/visual-qa, install the CLI and SKILL.md, and run a 4-viewport visual check every time you edit my frontend pages.`
+
 Requires **Python 3.10+**.
 
 ### Option A — One-line trial (direct from GitHub; PyPI release planned)

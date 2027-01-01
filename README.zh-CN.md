@@ -70,6 +70,9 @@
 
 ## 30 秒上手
 
+> **不会敲命令行？直接把下面这句话发给你的 Claude Code / Cursor / Antigravity / OpenCode：**  
+> `请阅读 https://github.com/supereric918/visual-qa，帮我装好工具并装载 SKILL.md，以后每次改完前端页面都自动截四视口红绿灯图验到全绿再交差。`
+
 环境要求：**Python 3.10+**。
 
 ### 方式一：一行试用（支持直接从 GitHub 运行；PyPI 发包计划中）
