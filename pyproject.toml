@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visual-qa"
+version = "0.1.0"
+description = "Fast headless multi-viewport screenshot contact sheet and 9-check DOM/optical visual QA auditor for local web pages and AI coding agents."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "SuperEric", email = "supereric918@gmail.com" },
+]
+keywords = [
+    "visual-qa",
+    "frontend",
+    "playwright",
+    "screenshot",
+    "contact-sheet",
+    "responsive",
+    "ai-agent",
+    "agent-skill",
+    "headless-chrome",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "Pillow>=10.0.0",
+    "playwright>=1.40.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/supereric918/visual-qa"
+Repository = "https://github.com/supereric918/visual-qa"
+Issues = "https://github.com/supereric918/visual-qa/issues"
+
+[project.scripts]
+visual-qa = "visual_qa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

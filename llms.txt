@@ -1,0 +1,25 @@
+# visual-qa
+
+> Fast local-only multi-viewport visual QA CLI that captures 4 screen sizes into one contact sheet and runs 9 deterministic DOM & optical checks for coding agents.
+
+## Problem Solved
+Coding agents edit HTML/CSS in text and never see rendered pixels on desktop or mobile—leading to horizontal overflow, broken images, ghost checkmarks, mismatched logos, and bloated sticky headers. `visual-qa` gives agents and humans one stitched `contact-sheet.png` plus machine-readable pass/fail checks in ~2.5s warm (~5.7s cold).
+
+## Key Facts
+- License: MIT
+- Speed: ~2.5s warm / ~5.7s cold across 4 viewports (`1920px`, `1440px`, `1280px`, `390px` mobile)
+- 9 deterministic checks: P0 (`js_errors`, `broken_images`, `horizontal_overflow`, `ghost_checkmarks`) and P1 (`tiny_text`, `orphan_cjk_lines`, `dual_logo_optical_mismatch`, `border_overlap_clash`, `sticky_viewport_bloat`)
+- Local-only by default (zero cloud uploads; `--allow-remote` opt-in)
+- Quiet headless rendering via `chrome-headless-shell` (zero macOS Dock bounce)
+- Includes `SKILL.md` for direct use with Claude Code, Cursor, OpenCode, and Antigravity
+
+## Quick Start
+```bash
+uvx --from git+https://github.com/supereric918/visual-qa visual-qa examples/buggy-page.html
+```
+
+## Key Files
+- [README (EN)](https://github.com/supereric918/visual-qa/blob/main/README.md)
+- [README (ZH)](https://github.com/supereric918/visual-qa/blob/main/README.zh-CN.md)
+- [Agent Skill](https://github.com/supereric918/visual-qa/blob/main/SKILL.md)
+- [Security Policy](https://github.com/supereric918/visual-qa/blob/main/SECURITY.md)

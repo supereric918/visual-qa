@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseGrid — Buggy Vibe-Coded Demo</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --accent: #2563eb;
+      --danger: #dc2626;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+    /* Stacked sticky promo banner + header (~143px, ~19.9% of 1280x720; intentionally below the 30% sticky_viewport_bloat threshold) */
+    .promo-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      height: 58px;
+      background: #1e293b;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 0 16px;
+      text-align: center;
+    }
+    header {
+      position: sticky;
+      top: 58px;
+      z-index: 20;
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    /* Deliberate P1: dual_logo_optical_mismatch (44px tall vs 18px tall) */
+    .logo-big {
+      display: block;
+      height: 44px;
+      width: auto;
+    }
+    .logo-small {
+      display: block;
+      height: 18px;
+      width: auto;
+    }
+    .cta-btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 24px 64px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 32px;
+      align-items: start;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 3.4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    /* Deliberate P1: border_overlap_clash (rounded card + thick top border) */
+    .alert-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--danger);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.05);
+    }
+    .chk-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .chk-visual {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      border: 1.5px solid #94a3b8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+    }
+    /* Deliberate P0: ghost_checkmarks (SVG stays visible even when unchecked!) */
+    .chk-visual svg {
+      width: 13px;
+      height: 13px;
+      display: block;
+    }
+    /* Deliberate P1: tiny_text (<10px desktop, <11px mobile) */
+    .fine-print {
+      margin: 8px 0 0;
+      font-size: 8.5px;
+      color: #64748b;
+    }
+    .broken-wrap {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .broken-wrap img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      background: #e2e8f0;
+      border: 1px dashed #94a3b8;
+    }
+    /* Deliberate P0: horizontal_overflow on 390px mobile (min-width: 480px) */
+    .pricing-strip {
+      margin-top: 28px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 20px 24px;
+      min-width: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .pricing-strip strong {
+      font-size: 18px;
+    }
+    .pricing-strip span {
+      color: #cbd5e1;
+      font-size: 13px;
+    }
+    .price-tag {
+      font-size: 24px;
+      font-weight: 700;
+      color: #38bdf8;
+      white-space: nowrap;
+    }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .nav-inner { padding: 14px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="promo-bar">
+    Seeded demo page. Intentional visual regressions live here.
+  </div>
+
+  <header>
+    <div class="nav-inner">
+      <div class="brand-group">
+        <img
+          class="logo-big"
+          alt="PulseGrid"
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='44' viewBox='0 0 140 44'%3E%3Crect x='2' y='4' width='36' height='36' rx='8' fill='%232563eb'/%3E%3Cpath d='M10 24h5l4-9 5 16 3-7h4' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ctext x='46' y='28' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%230f172a'%3EPulseGrid%3C/text%3E%3C/svg%3E"
+        >
+        <img
+          class="logo-small"
+          alt="PartnerCo"
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='18' viewBox='0 0 90 18'%3E%3Crect x='1' y='1' width='16' height='16' rx='8' fill='%230f172a'/%3E%3Ctext x='22' y='13' font-family='Arial,sans-serif' font-size='12' font-weight='600' fill='%23334155'%3EPartnerCo%3C/text%3E%3C/svg%3E"
+        >
+      </div>
+      <a class="cta-btn" href="#pricing">Get Started</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Looks fine in code. Breaks on real screens.</h1>
+        <p class="lead">
+          Six classic frontend regressions seeded in plain sight.
+        </p>
+
+        <div class="alert-card">
+          <label class="chk-item">
+            <input type="checkbox" style="display:none">
+            <span class="chk-visual">
+              <svg viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 6.2L5 8.7L9.5 3.5" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span>Accept terms (unchecked ghost checkmark!)</span>
+          </label>
+          <p class="fine-print">8.5px fine print fails readability checks.</p>
+        </div>
+      </div>
+
+      <div class="broken-wrap">
+        <!-- Deliberate P0: broken_images (invalid inline PNG data URI) -->
+        <img src="data:image/png;base64,BROKEN" alt="Broken dashboard preview">
+      </div>
+    </section>
+
+    <section class="pricing-strip" id="pricing">
+      <div>
+        <strong>Enterprise Plan (min-width: 480px)</strong><br>
+        <span>Fine on desktop. Overflows on 390px mobile.</span>
+      </div>
+      <div class="price-tag">$299 / mo</div>
+    </section>
+  </main>
+
+  <script>
+    // Deliberate P0: js_errors
+    console.error("Pricing widget init failed: window.BILLING_CONFIG is undefined");
+  </script>
+</body>
+</html>
