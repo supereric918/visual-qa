@@ -229,9 +229,9 @@ Copy the bundled [`SKILL.md`](SKILL.md) into your client's skills folder so the 
 
 ---
 
-## SuperEric · 赛博大表哥 (supereric918) Open-Source Series
+## Eric's Open-Source Series (赛博大表哥 · @supereric918)
 
-**[Follow SuperEric · 赛博大表哥 (@supereric918)](https://github.com/supereric918)** for upcoming drops · Built by **SuperEric · 赛博大表哥** (`supereric918@gmail.com`) · MIT License
+**[Follow Eric · 赛博大表哥 (@supereric918)](https://github.com/supereric918)** for upcoming drops · Built by **Eric (赛博大表哥)** (`supereric918@gmail.com`) · MIT License
 
 ### Wave 1 — Live Now
 | Repository | What it does |
@@ -251,4 +251,4 @@ If `visual-qa` caught a broken mobile layout before your users did, consider giv
 
 ## License
 
-[MIT](LICENSE) © 2026-2027 SuperEric · 赛博大表哥
+[MIT](LICENSE) © 2026-2027 Eric (@supereric918)

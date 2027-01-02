@@ -229,7 +229,7 @@ python3 -m unittest discover -s tests -v
 
 ## 赛博大表哥（supereric918）开源系列
 
-**[关注赛博大表哥（@supereric918）](https://github.com/supereric918)** 获取后续开源更新 · 作者：**赛博大表哥 · SuperEric**（全网同名 · `supereric918@gmail.com`）· MIT License
+**[关注赛博大表哥（@supereric918）](https://github.com/supereric918)** 获取后续开源更新 · 作者：**赛博大表哥**（全网同名 · `supereric918@gmail.com`）· MIT License
 
 ### Wave 1（已发布）
 | 仓库 | 中文名与定位 |
@@ -249,4 +249,4 @@ python3 -m unittest discover -s tests -v
 
 ## 开源协议
 
-[MIT](LICENSE) © 2026-2027 赛博大表哥 · SuperEric
+[MIT](LICENSE) © 2026-2027 赛博大表哥 (@supereric918)
