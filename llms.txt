@@ -6,6 +6,7 @@
 Coding agents edit HTML/CSS in text and never see rendered pixels on desktop or mobile—leading to horizontal overflow, broken images, ghost checkmarks, mismatched logos, and bloated sticky headers. `visual-qa` gives agents and humans one stitched `contact-sheet.png` plus machine-readable pass/fail checks in ~2.5s warm (~5.7s cold).
 
 ## Key Facts
+- Author: SuperEric · 赛博大表哥 (https://github.com/supereric918)
 - License: MIT
 - Speed: ~2.5s warm / ~5.7s cold across 4 viewports (`1920px`, `1440px`, `1280px`, `390px` mobile)
 - 9 deterministic checks: P0 (`js_errors`, `broken_images`, `horizontal_overflow`, `ghost_checkmarks`) and P1 (`tiny_text`, `orphan_cjk_lines`, `dual_logo_optical_mismatch`, `border_overlap_clash`, `sticky_viewport_bloat`)
