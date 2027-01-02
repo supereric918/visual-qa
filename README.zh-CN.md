@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](README.md) | **简体中文**
+[English](README.md) &nbsp;|&nbsp; **简体中文**
 
 # `visual-qa` · 眼见为实
 
@@ -229,16 +229,16 @@ python3 -m unittest discover -s tests -v
 
 ## 赛博大表哥（supereric918）开源系列
 
-**[关注赛博大表哥（@supereric918）](https://github.com/supereric918)** 获取后续开源更新 · 作者：**SuperEric · 赛博大表哥**（全网同名 · `supereric918@gmail.com`）· MIT License
+**[关注赛博大表哥（@supereric918）](https://github.com/supereric918)** 获取后续开源更新 · 作者：**赛博大表哥 · SuperEric**（全网同名 · `supereric918@gmail.com`）· MIT License
 
 ### Wave 1（已发布）
 | 仓库 | 中文名与定位 |
 | --- | --- |
-| [**visual-qa**](https://github.com/supereric918/visual-qa) | **眼见为实** · ~2.5 秒四视口网页视觉走查拼图与 9 项 DOM/光学硬伤验收 |
-| [**html-deck-to-pdf**](https://github.com/supereric918/html-deck-to-pdf) | **一稿过** · 16:9 HTML 提案满版 PDF 渲染、Poppler 逐页体检与中英字体裁剪 |
-| [**mcp-http-gateway**](https://github.com/supereric918/mcp-http-gateway) | **MCP 中枢** · 零依赖 `stdio` → HTTP 共享网关，按需唤醒、闲时 0 MB 休眠 |
-| [**nomos**](https://github.com/supereric918/nomos) | **约法** · 给 Agent 的 ~9 KB 运行协议：8 条红线、CTO 叫停门与自动建档 |
-| [**amber**](https://github.com/supereric918/amber) | **琥珀** · 多 Agent 共享记忆与资产中枢（PostgreSQL + pgvector），数据库层防篡改 · `AGPL-3.0 + Commercial` |
+| [**visual-qa**](https://github.com/supereric918/visual-qa/blob/main/README.zh-CN.md) | **眼见为实** · ~2.5 秒四视口网页视觉走查拼图与 9 项 DOM/光学硬伤验收 |
+| [**html-deck-to-pdf**](https://github.com/supereric918/html-deck-to-pdf/blob/main/README.zh-CN.md) | **一稿过** · 16:9 HTML 提案满版 PDF 渲染、Poppler 逐页体检与中英字体裁剪 |
+| [**mcp-http-gateway**](https://github.com/supereric918/mcp-http-gateway/blob/main/README.zh-CN.md) | **MCP 中枢** · 零依赖 `stdio` → HTTP 共享网关，按需唤醒、闲时 0 MB 休眠 |
+| [**nomos**](https://github.com/supereric918/nomos/blob/main/README.zh-CN.md) | **约法** · 给 Agent 的 ~9 KB 运行协议：8 条红线、CTO 叫停门与自动建档 |
+| [**amber**](https://github.com/supereric918/amber/blob/main/README.zh-CN.md) | **琥珀** · 多 Agent 共享记忆与资产中枢（PostgreSQL 17 + pgvector），数据库层防篡改 · `AGPL-3.0 + Commercial` |
 
 ### 下一站预告
 **`bbridge`** · `camera-tuner` · `quota-widget` · `mic-pause` · `macos-cu`
@@ -249,4 +249,4 @@ python3 -m unittest discover -s tests -v
 
 ## 开源协议
 
-[MIT](LICENSE) © 2026-2027 SuperEric · 赛博大表哥
+[MIT](LICENSE) © 2026-2027 赛博大表哥 · SuperEric

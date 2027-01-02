@@ -1,6 +1,6 @@
 <div align="center">
 
-**English** | [简体中文](README.zh-CN.md)
+**English** &nbsp;|&nbsp; **[👉 简体中文文档 (Chinese)](README.zh-CN.md)**
 
 # `visual-qa`
 
@@ -240,7 +240,7 @@ Copy the bundled [`SKILL.md`](SKILL.md) into your client's skills folder so the 
 | [**html-deck-to-pdf**](https://github.com/supereric918/html-deck-to-pdf) | Exact 16:9 HTML slide deck → PDF renderer, Poppler layout linter & CJK/Latin font subsetter |
 | [**mcp-http-gateway**](https://github.com/supereric918/mcp-http-gateway) | Zero-dependency lazy-start HTTP gateway for `stdio` MCP servers — idles down to **0 MB RAM** |
 | [**nomos**](https://github.com/supereric918/nomos) | ~9 KB agent-native operating protocol: 8 red lines, CTO stop gate & self-built user profile |
-| [**amber**](https://github.com/supereric918/amber) | Multi-agent shared memory & registry MCP server (PostgreSQL + pgvector) with DB-enforced tamper resistance · `AGPL-3.0 + Commercial` |
+| [**amber**](https://github.com/supereric918/amber) | Multi-agent shared memory & registry MCP server (PostgreSQL 17 + pgvector) with DB-enforced tamper resistance · `AGPL-3.0 + Commercial` |
 
 ### Next Drops
 **`bbridge`** · `camera-tuner` · `quota-widget` · `mic-pause` · `macos-cu`
