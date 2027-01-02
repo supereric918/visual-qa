@@ -73,6 +73,9 @@
 > **不会敲命令行？直接把下面这句话发给你的 Claude Code / Cursor / Antigravity / OpenCode：**  
 > `请阅读 https://github.com/supereric918/visual-qa，帮我装好工具并装载 SKILL.md，以后每次改完前端页面都自动截四视口红绿灯图验到全绿再交差。`
 
+> **装完立刻试这 1 句话（30 秒看红绿灯总览图）：**  
+> 直接对 AI 说：`跑一下 visual-qa examples/buggy-page.html --strict，打开生成的 contact-sheet.png 给我指出手机端哪几个元素溢出了` —— 你会亲眼看到它 2.5 秒交出四屏红绿灯总览图和精确到 CSS 选择器的硬伤清单。
+
 环境要求：**Python 3.10+**。
 
 ### 方式一：一行试用（支持直接从 GitHub 运行；PyPI 发包计划中）

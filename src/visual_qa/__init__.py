@@ -5,7 +5,7 @@ from .models import SEVERITY_P0, SEVERITY_P1, AuditResult, Finding, Viewport, Vi
 from .runner import run_visual_qa
 from .security import is_allowed_runtime_url, validate_target
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "__version__",

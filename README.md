@@ -74,6 +74,9 @@ Without that visual loop, even when an agent claims a page is "clean and respons
 > Paste this into Claude Code, Cursor, Antigravity, or OpenCode:  
 > `Read https://github.com/supereric918/visual-qa, install the CLI and SKILL.md, and run a 4-viewport visual check every time you edit my frontend pages.`
 
+> **Try this right after installing (see the contact sheet in 30 seconds):**  
+> Ask your agent: `Run visual-qa examples/buggy-page.html --strict, inspect contact-sheet.png, and list the exact 390px mobile overflow culprits.` You get a 4-viewport traffic-light sheet + pinpoint CSS selectors in ~2.5 seconds.
+
 Requires **Python 3.10+**.
 
 ### Option A — One-line trial (direct from GitHub; PyPI release planned)
